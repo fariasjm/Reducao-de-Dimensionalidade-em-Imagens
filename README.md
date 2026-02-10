@@ -1,1 +1,9 @@
-# Reducao-de-Dimensionalidade-em-Imagens
+# Redução de Dimensionalidade em Imagens
+
+
+
+
+
+
+
+
