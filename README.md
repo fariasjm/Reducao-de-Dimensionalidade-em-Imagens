@@ -1,8 +1,6 @@
-## Redução de Dimensionalidade em Imagens para Redes Neurais
+## Redução de Dimensionalidade em Imagens
 
-Redução de dimensionalidade é uma técnica crucial para o processamento de imagens em redes neurais, particularmente quando se trabalha com grandes volumes de dados ou imagens de alta resolução. Abaixo estão os principais conceitos e abordagens:
-
-#### 1. **Por que Reduzir a Dimensionalidade?**
+#### 1. Objetivo
 - **Eficiência Computacional**: Imagens de alta resolução possuem muitos pixels, resultando em grandes matrizes de dados que podem ser computacionalmente dispendiosas para processar.
 - **Evitar Overfitting**: Redes neurais com muitas entradas correm o risco de se ajustar demais aos dados de treinamento, prejudicando a generalização.
 - **Facilitar a Análise**: Reduzir a dimensionalidade pode destacar as características mais importantes da imagem, ignorando ruídos.
